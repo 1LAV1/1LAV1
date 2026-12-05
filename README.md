@@ -12,7 +12,7 @@
     -   [SPAM CLASSIFIER](https://github.com/1LAV1/SMS-EMAIL-SPAM-PREDICTER)
     - 
 
-- 📫 How to reach me **lav3831@gmail.com**
+- 📫 How to reach me **1lav16575@gmail.com**
 
 - ⚡ Fun fact **I think I am funny**
 
